@@ -1,0 +1,8 @@
+{
+  "bands": [
+    { "name": "Blue",   "upperBpm": 75,  "hue": 0.0,  "color": "#83adff" },
+    { "name": "Yellow", "upperBpm": 90,  "hue": -0.3, "color": "#f2d479" },
+    { "name": "Red",    "upperBpm": 130, "hue": -0.5, "color": "#ff8796" },
+    { "name": "Purple", "upperBpm": 256, "hue": 0.2,  "color": "#b3a0f6" }
+  ]
+}
